@@ -1,0 +1,7 @@
+ID     | Command line              | Date and time    | Action(s)      | Altered
+--------------------------------------------------------------------------------
+     5 | upgrade -y                | 2026-11-29 12:05 | I, O, U        |  419 EE
+     4 | install -y nginx libcap-n | 2026-11-29 12:04 | I, U           |    9  <
+     3 | autoremove -y --setopt=me | 2026-10-26 22:25 | Removed        |    1 ><
+     2 | remove -y --setopt=metada | 2026-10-26 22:24 | Removed        |    4 >E
+     1 |                           | 2026-10-26 22:18 | Install        | 1887 EE
